@@ -1,0 +1,5 @@
+{
+  "name": "SplitSmart AI",
+  "description": "An intelligent split-screen bill splitter that uses AI to parse receipts and a chat interface to assign costs via natural language.",
+  "requestFramePermissions": []
+}
